@@ -1,0 +1,76 @@
+# Directive_0 - Von Neumann Probe Idle Game
+
+## Project Overview
+This is a space-based idle incremental game where players guide a Von Neumann probe as it mines resources, builds systems, and replicates itself across the galaxy.
+
+## Architecture Guidelines
+
+### Tick System
+- Use the existing TickSystem class for all game updates
+- Tick rate is 100ms (10 ticks per second)
+- All game logic should be deterministic and time-based
+- Use the Tickable interface for new systems
+
+### Resource System
+- Start with Power as the primary resource
+- Add new resources incrementally: Minerals, Processed Materials, Advanced Components
+- Resources should have clear dependencies (Power → Minerals → Processed Materials)
+- Use the Resources interface for all resource calculations
+
+### System Design
+- Use "systems" not "buildings" (thematic for a space probe)
+- Systems consume and generate resources
+- Each system has: id, name, count, baseCost, baseProduction, costMultiplier, unlocked
+- Systems should be deployable and upgradeable
+
+### Code Style
+- Use TypeScript for all game logic
+- Prefer functional components in React
+- Use the useGameState hook for all game interactions
+- Keep UI components simple and focused
+- Use Pico.css for styling (no custom CSS unless necessary)
+- Don't import React unnecessarily (use JSX without import)
+
+### Game Balance
+- Start simple: just Power generation
+- Add complexity gradually
+- Each new system should have clear purpose and progression
+- Cost scaling should be reasonable (1.15x multiplier is good)
+
+### File Structure
+- `/src/types/` - TypeScript interfaces
+- `/src/systems/` - Game logic systems
+- `/src/data/` - Initial game data and configurations
+- `/src/hooks/` - React hooks for game state
+- `/src/components/` - React UI components
+
+## Development Priorities
+1. Get basic Power generation working
+2. Add Mining Drones (consume Power, generate Minerals)
+3. Add Refineries (consume Minerals, generate Processed Materials)
+4. Add zone progression and new systems
+5. Add upgrades and efficiency improvements
+
+## Thematic Elements
+- Use space/tech terminology
+- Systems should feel like probe components
+- UI should have a HUD/terminal aesthetic
+- Narrative should focus on autonomous expansion
+
+## Performance Considerations
+- Keep tick calculations lightweight
+- Use React.memo for components that don't need frequent updates
+- Consider Web Workers for heavy calculations later
+- Optimize for mobile performance
+
+## Testing Strategy
+- Test resource generation accuracy
+- Verify cost scaling works correctly
+- Ensure offline progress calculation is accurate
+- Test system deployment and resource consumption
+
+## Communication Style
+- Be direct and honest
+- Don't be overly deferential or "kiss ass"
+- Focus on practical solutions
+- If something isn't working, say so clearly 

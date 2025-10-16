@@ -1,0 +1,395 @@
+.main-ui {
+  position: absolute;
+  display: flex;
+  top: 0;
+  left: 0;
+  display: flex;
+  gap: 2em;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.resource-container {
+  padding: 1em;
+  width: 20vw;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+/* Resources Panel Styles */
+.resources-panel {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+.resources-panel-header {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.75em;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.resources-panel-header h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.1em;
+}
+
+.resources-panel-content {
+  padding: 1em;
+}
+
+.resource-item {
+  margin-bottom: 1em;
+}
+
+.resource-item:last-child {
+  margin-bottom: 0;
+}
+
+.resource-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5em;
+}
+
+.resource-name {
+  color: #ccc;
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.resource-value {
+  color: #fff;
+  font-size: 0.9em;
+  font-weight: bold;
+}
+
+.resource-bar {
+  width: 100%;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+}
+
+.resource-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.power-fill {
+  background: linear-gradient(90deg, #4caf50, #8bc34a);
+}
+
+.resource-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 0.5em;
+}
+
+.resource-header h3 {
+  margin: 0 0 0.5em 0;
+  color: #fff;
+  font-size: 1.2em;
+}
+
+.resource-header p {
+  margin: 0;
+  color: #ccc;
+}
+
+.system-panel {
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  overflow: hidden;
+}
+
+.system-panel-header {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.75em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.system-panel-header h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 1.1em;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5em;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.close-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.system-panel-content {
+  padding: 1em;
+}
+
+.system-description {
+  color: #ccc;
+  margin: 0 0 1em 0;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+
+.system-stats {
+  margin-bottom: 1em;
+}
+
+.stat {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5em;
+  color: #fff;
+  font-size: 0.9em;
+}
+
+.stat span:first-child {
+  color: #ccc;
+}
+
+.system-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+.build-btn, .upgrade-btn {
+  background-color: rgba(0, 255, 0, 0.2);
+  border: 1px solid rgba(0, 255, 0, 0.5);
+  color: #fff;
+  padding: 0.5em;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.2s;
+}
+
+.build-btn:hover, .upgrade-btn:hover {
+  background-color: rgba(0, 255, 0, 0.3);
+}
+
+.upgrade-btn {
+  background-color: rgba(0, 150, 255, 0.2);
+  border-color: rgba(0, 150, 255, 0.5);
+}
+
+.upgrade-btn:hover {
+  background-color: rgba(0, 150, 255, 0.3);
+}
+
+.system-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* width: 60vw; */
+  pointer-events: auto;
+}
+
+.debug-container {
+  padding: 1em;
+  width: 20vw;
+  pointer-events: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.debug-header {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 0.5em;
+}
+
+.debug-header p {
+  margin: 0 0 0.25em 0;
+  color: #ccc;
+  font-size: 0.9em;
+}
+
+.debug-actions {
+  display: flex;
+  gap: 0.5em;
+  margin-top: 0.5em;
+}
+
+.debug-actions button {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  padding: 0.25em 0.5em;
+  cursor: pointer;
+  font-size: 0.8em;
+}
+
+.debug-actions button:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Log Panel Styles */
+.log-panel {
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.log-panel-header {
+  background-color: rgba(255, 255, 255, 0.1);
+  padding: 0.5em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.log-panel-header h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 1em;
+}
+
+.clear-logs-btn {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #fff;
+  padding: 0.25em 0.5em;
+  cursor: pointer;
+  font-size: 0.8em;
+}
+
+.clear-logs-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.log-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5em;
+}
+
+.no-logs {
+  color: #666;
+  text-align: center;
+  font-style: italic;
+  margin: 1em 0;
+}
+
+.log-entry {
+  margin-bottom: 0.75em;
+  padding: 0.5em;
+  border-left: 3px solid transparent;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.log-entry:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.log-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25em;
+  font-size: 0.8em;
+}
+
+.log-time {
+  color: #888;
+}
+
+.log-type {
+  padding: 0.1em 0.3em;
+  font-size: 0.7em;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+
+
+.log-message {
+  color: #fff;
+  font-size: 0.9em;
+  line-height: 1.3;
+}
+
+/* Log type colors */
+.log-success {
+  border-left-color: #4caf50;
+}
+
+.log-success .log-type {
+  background-color: rgba(76, 175, 80, 0.2);
+  color: #4caf50;
+}
+
+.log-warning {
+  border-left-color: #ff9800;
+}
+
+.log-warning .log-type {
+  background-color: rgba(255, 152, 0, 0.2);
+  color: #ff9800;
+}
+
+.log-error {
+  border-left-color: #f44336;
+}
+
+.log-error .log-type {
+  background-color: rgba(244, 67, 54, 0.2);
+  color: #f44336;
+}
+
+.log-info {
+  border-left-color: #2196f3;
+}
+
+.log-info .log-type {
+  background-color: rgba(33, 150, 243, 0.2);
+  color: #2196f3;
+}
+
+/* Log category styles */
+.log-category-system {
+  border-left-width: 3px;
+}
+
+.log-category-resource {
+  border-left-width: 4px;
+}
+
+.log-category-milestone {
+  border-left-width: 5px;
+}
+
+.log-category-action {
+  border-left-width: 3px;
+  border-left-style: dashed;
+}
+
+.log-category-debug {
+  opacity: 0.7;
+  border-left-style: dotted;
+}
